@@ -23,7 +23,7 @@ A simple option is GitHub Pages:
 
 IMPORTANT BEFORE LAUNCH
 - Confirm that Evolvv is legally available as an organization/brand name; this site does not constitute trademark or entity-name clearance.
-- The hello@evolvv.org address is a placeholder suggestion. Do not publish it until you own the domain and have configured that inbox. Replace it with a working address first.
+- The hi.evolv@gmail.com address is a placeholder suggestion. Do not publish it until you own the domain and have configured that inbox. Replace it with a working address first.
 - Review the privacy notice and add accurate organization/legal contact details before collecting personal information.
 - External resource links lead to third-party organizations; check them periodically.
 - No user accounts, member directory, donations, newsletter, or form submissions are enabled in this starter.
